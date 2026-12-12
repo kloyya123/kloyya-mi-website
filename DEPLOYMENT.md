@@ -18,6 +18,7 @@ Supabase project URL and publishable key are already set in `.env.local` (local 
 
 - **Supabase:** project `kxyayqxqzjhlvpggamsy`; `early_access` table and insert-only RLS policy applied.
 - **GitHub:** https://github.com/kloyya123/kloyya-mi-website (`main` branch).
+- **Vercel:** https://vercel.com/kloyyami/kloyya-mi-website.
 
 Never send a Supabase **service-role** key. The site only needs the public anon key.
 

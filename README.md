@@ -32,6 +32,7 @@ npm run preview     # preview the production build at http://localhost:4173/
 
 - **Production URL:** https://www.kloyya.com
 - **Repository:** https://github.com/kloyya123/kloyya-mi-website
+- **Vercel project:** https://vercel.com/kloyyami/kloyya-mi-website
 - **Host:** Vercel, deployed automatically from the `main` branch
 
 The Supabase project is provisioned and the early-access schema is applied. `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are set for local development in `.env.local` and committed as browser-safe build values in `.env.production`. Full handoff steps and the post-deploy checklist are in [`DEPLOYMENT.md`](./DEPLOYMENT.md). `vercel.json` handles the SPA routes.
